@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Arley.png">
+	<!-- Created with Adobe Animate version 24.0.5.40 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="bop instance0000" x="0" y="0" width="413" height="268" frameX="-2" frameY="-5" frameWidth="421" frameHeight="274"/>
+	<SubTexture name="bop instance0001" x="423" y="0" width="421" height="269" frameX="0" frameY="-5" frameWidth="421" frameHeight="274"/>
+	<SubTexture name="bop instance0002" x="423" y="0" width="421" height="269" frameX="0" frameY="-5" frameWidth="421" frameHeight="274"/>
+	<SubTexture name="bop instance0003" x="0" y="279" width="397" height="269" frameX="-6" frameY="-5" frameWidth="421" frameHeight="274"/>
+	<SubTexture name="bop instance0004" x="0" y="279" width="397" height="269" frameX="-6" frameY="-5" frameWidth="421" frameHeight="274"/>
+	<SubTexture name="bop instance0005" x="407" y="279" width="387" height="273" frameX="-9" frameY="-1" frameWidth="421" frameHeight="274"/>
+	<SubTexture name="bop instance0006" x="407" y="279" width="387" height="273" frameX="-9" frameY="-1" frameWidth="421" frameHeight="274"/>
+	<SubTexture name="bop instance0007" x="0" y="562" width="382" height="274" frameX="-12" frameY="0" frameWidth="421" frameHeight="274"/>
+	<SubTexture name="bop instance0008" x="0" y="562" width="382" height="274" frameX="-12" frameY="0" frameWidth="421" frameHeight="274"/>
+</TextureAtlas>

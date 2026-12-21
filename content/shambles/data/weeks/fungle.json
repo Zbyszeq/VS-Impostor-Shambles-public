@@ -1,0 +1,21 @@
+{
+	"songs": [
+		["", "marceline", "###### ######"],
+		["Overgrown", "alora", "Overgrown"]
+	],
+	"difficulties": [
+		"Normal"
+	],
+	
+	"weekName": "Dead Air",
+	"weekDescription": "MIRA's makeshift outpost on Fungle has gone dark, so HQ decided to send a crew to check in. Boyfriend and Girlfriend tag along as recon agents with ulterior motives - to record some funky beats. Little do they know, the real danger came with them on the Dropship.",
+	
+	"rolesFlag":true,
+	"impostors":2,
+	"map":"fungle",
+	"iconUsed":"alora",
+	"crew":8,
+
+	"hideStoryMode": false,
+	"hideFreeplay": false
+}

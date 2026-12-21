@@ -1,0 +1,10 @@
+{
+	"folder": "assets/melanie",
+	"offsets": [0, 0],
+	"scale": 1,
+	"antialiasing": true,
+	"frames": [
+		{ "image": "normal", "offsets": [0, 0] },
+		{ "image": "losing", "offsets": [0, 0] }
+	]
+}

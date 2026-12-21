@@ -1,0 +1,105 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "anims/Idle instance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				8,
+				-55
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "anims/singDOWN instance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-8,
+				36
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "anims/singUP instance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-21,
+				4
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "anims/singLEFT instance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-38,
+				34
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "anims/singRIGHT instance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-36,
+				12
+			],
+			"anim": "cheer",
+			"fps": 24,
+			"name": "anims/cheer instance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				2,
+				-16
+			],
+			"anim": "sadge",
+			"fps": 24,
+			"name": "anims/sadge instance",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"ghosts_enabled": false,
+	"image": "characters/Alora",
+	"position": [
+		0,
+		0
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": false,
+	"gameover_confirm_sound": null,
+	"healthicon": "alora",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": false,
+	"healthbar_colour": -2404246,
+	"camera_position": [
+		230,
+		-170
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

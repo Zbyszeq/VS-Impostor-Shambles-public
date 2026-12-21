@@ -1,0 +1,138 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceLeft-right",
+			"indices": [],
+			"name": "GFanims/dance left looking right instance"
+		},
+		{
+			"offsets": [
+				-7,
+				1
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceRight-right",
+			"indices": [],
+			"name": "GFanims/dance right looking right instance"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceLeft-look-left",
+			"indices": [],
+			"name": "GFanims/lookto left dance left instance"
+		},
+		{
+			"offsets": [
+				-7,
+				1
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceRight-left",
+			"indices": [],
+			"name": "GFanims/dance right looking left instance"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceLeft-left",
+			"indices": [],
+			"name": "GFanims/dance left looking left instance"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceLeft-look-right",
+			"indices": [],
+			"name": "GFanims/lookto right dance left instance"
+		},
+		{
+			"offsets": [
+				-7,
+				1
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceRight-look-right",
+			"indices": [],
+			"name": "GFanims/lookto right dance right instance"
+		},
+		{
+			"offsets": [
+				-7,
+				1
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceRight-look-left",
+			"indices": [],
+			"name": "GFanims/lookto left dance right instance"
+		},
+		{
+			"offsets": [
+				-6,
+				4
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "cheer",
+			"indices": [],
+			"name": "GFanims/cheer instance"
+		},
+		{
+			"offsets": [
+				-7,
+				11
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "sadge",
+			"indices": [],
+			"name": "GFanims/sadge instance"
+		}
+	],
+	"no_antialiasing": false,
+	"ghosts_enabled": false,
+	"image": "characters/ShamblesGF",
+	"position": [
+		0,
+		0
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": false,
+	"gameover_confirm_sound": null,
+	"healthicon": "gf",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": false,
+	"healthbar_colour": -5963699,
+	"camera_position": [
+		-20,
+		-20
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

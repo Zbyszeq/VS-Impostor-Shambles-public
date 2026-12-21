@@ -1,0 +1,3 @@
+Var 1: The speed of the camera, regular one is 20
+
+changes the camera speed obviously yeah

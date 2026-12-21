@@ -1,0 +1,150 @@
+{
+    "fliers":[
+        {
+            "name":"boyfriend",
+            "file":"fliers/boyfriend",
+            "weight":0.9,
+            "velocity":{
+                "x":{"min":30, "max":100},
+                "y":{"min":40, "max":90}
+            },
+            "spin":{"min":50, "max":90},
+            "scale":{
+                "x":0.35,
+                "y":0.35
+            }
+        },
+        {
+            "name":"girlfriend",
+            "file":"fliers/girlfriend",
+            "weight":0.9,
+            "velocity":{
+                "x":{"min":30, "max":100},
+                "y":{"min":10, "max":30}
+            },
+            "spin":{"min":5, "max":15},
+            "scale":{
+                "x":0.3,
+                "y":0.3
+            }
+        },
+        {
+            "name":"alora",
+            "file":"fliers/alora",
+            "velocity":{
+                "x":{"min":30, "max":100},
+                "y":{"min":10, "max":30}
+            },
+            "spin":{"min":5, "max":15},
+            "scale":{
+                "x":0.3,
+                "y":0.3
+            }
+        },
+        {
+            "name":"arley",
+            "file":"fliers/arley",
+            "velocity":{
+                "x":{"min":30, "max":100},
+                "y":{"min":10, "max":30}
+            },
+            "spin":{"min":5, "max":15},
+            "scale":{
+                "x":0.3,
+                "y":0.3
+            }
+        },
+        {
+            "name":"catcher",
+            "file":"fliers/catcher",
+            "velocity":{
+                "x":{"min":30, "max":100},
+                "y":{"min":10, "max":30}
+            },
+            "spin":{"min":5, "max":15},
+            "scale":{
+                "x":0.35,
+                "y":0.35
+            }
+        },
+        {
+            "name":"flare",
+            "file":"fliers/flare",
+            "velocity":{
+                "x":{"min":30, "max":100},
+                "y":{"min":10, "max":30}
+            },
+            "spin":{"min":5, "max":15},
+            "scale":{
+                "x":0.3,
+                "y":0.3
+            }
+        },
+        {
+            "name":"looksie",
+            "file":"fliers/looksie",
+            "weight":0.1,
+            "velocity":{
+                "x":{"min":30, "max":100},
+                "y":{"min":10, "max":30}
+            },
+            "spin":{"min":5, "max":15},
+            "scale":{
+                "x":0.3,
+                "y":0.3
+            }
+        },
+        {
+            "name":"marceline",
+            "file":"fliers/marceline",
+            "velocity":{
+                "x":{"min":30, "max":100},
+                "y":{"min":10, "max":30}
+            },
+            "spin":{"min":5, "max":15},
+            "scale":{
+                "x":0.3,
+                "y":0.3
+            }
+        },
+        {
+            "name":"melanie",
+            "file":"fliers/melanie",
+            "velocity":{
+                "x":{"min":30, "max":100},
+                "y":{"min":10, "max":30}
+            },
+            "spin":{"min":5, "max":15},
+            "scale":{
+                "x":0.3,
+                "y":0.3
+            }
+        },
+        {
+            "name":"moro",
+            "file":"fliers/moro",
+            "velocity":{
+                "x":{"min":30, "max":100},
+                "y":{"min":10, "max":30}
+            },
+            "spin":{"min":5, "max":15},
+            "scale":{
+                "x":0.35,
+                "y":0.35
+            }
+        },
+        {
+            "name":"tawny",
+            "file":"fliers/tawny",
+            "velocity":{
+                "x":{"min":30, "max":100},
+                "y":{"min":10, "max":30}
+            },
+            "spin":{"min":5, "max":15},
+            "scale":{
+                "x":0.3,
+                "y":0.3
+            }
+        }
+    ]
+}

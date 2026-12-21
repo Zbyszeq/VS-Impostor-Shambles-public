@@ -1,0 +1,9 @@
+{
+	"defaultZoom": 0.7,
+
+	"boyfriend": [1500, 860],
+	"girlfriend": [1150, 720],
+	"opponent": [500, 900],
+	"hide_girlfriend": false,
+	"camera_speed": 1
+}

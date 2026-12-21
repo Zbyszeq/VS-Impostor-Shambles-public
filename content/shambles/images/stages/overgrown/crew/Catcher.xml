@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Catcher.png">
+	<!-- Created with Adobe Animate version 24.0.5.40 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="bop instance0000" x="0" y="0" width="648" height="854" frameX="-7" frameY="-15" frameWidth="667" frameHeight="887"/>
+	<SubTexture name="bop instance0001" x="658" y="0" width="655" height="868" frameX="0" frameY="-19" frameWidth="667" frameHeight="887"/>
+	<SubTexture name="bop instance0002" x="658" y="0" width="655" height="868" frameX="0" frameY="-19" frameWidth="667" frameHeight="887"/>
+	<SubTexture name="bop instance0003" x="1323" y="0" width="643" height="859" frameX="-19" frameY="-15" frameWidth="667" frameHeight="887"/>
+	<SubTexture name="bop instance0004" x="1323" y="0" width="643" height="859" frameX="-19" frameY="-15" frameWidth="667" frameHeight="887"/>
+	<SubTexture name="bop instance0005" x="0" y="878" width="644" height="846" frameX="-21" frameY="-6" frameWidth="667" frameHeight="887"/>
+	<SubTexture name="bop instance0006" x="0" y="878" width="644" height="846" frameX="-21" frameY="-6" frameWidth="667" frameHeight="887"/>
+	<SubTexture name="bop instance0007" x="654" y="878" width="641" height="841" frameX="-26" frameY="0" frameWidth="667" frameHeight="887"/>
+	<SubTexture name="bop instance0008" x="654" y="878" width="641" height="841" frameX="-26" frameY="0" frameWidth="667" frameHeight="887"/>
+	<SubTexture name="bop instance0009" x="654" y="878" width="641" height="841" frameX="-26" frameY="0" frameWidth="667" frameHeight="887"/>
+	<SubTexture name="bop instance0010" x="654" y="878" width="641" height="841" frameX="-26" frameY="0" frameWidth="667" frameHeight="887"/>
+	<SubTexture name="bop instance0011" x="654" y="878" width="641" height="841" frameX="-26" frameY="0" frameWidth="667" frameHeight="887"/>
+	<SubTexture name="bop instance0012" x="654" y="878" width="641" height="841" frameX="-26" frameY="0" frameWidth="667" frameHeight="887"/>
+	<SubTexture name="bop instance0013" x="654" y="878" width="641" height="841" frameX="-26" frameY="0" frameWidth="667" frameHeight="887"/>
+</TextureAtlas>

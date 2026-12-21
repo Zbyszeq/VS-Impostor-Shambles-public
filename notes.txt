@@ -1,0 +1,26 @@
+quick tutorial for building:
+in the project directory, run:
+
+
+```
+
+haxelib git hxpkg https://github.com/ADA-Funni/hxpkg add-hmm-compatibility
+haxelib run hxpkg install
+
+```
+
+
+then (I'm almost sure it's done one time only):
+```
+
+haxelib run lime rebuild cpp -release
+
+```
+
+
+and finally, to build regularly after changes are made:
+```
+
+haxelib run lime test windows -release
+
+```

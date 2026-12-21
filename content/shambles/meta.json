@@ -1,0 +1,9 @@
+{
+    "name": "VS Impostor: Shambles",
+    "description": "",
+    "global": true,
+
+    "windowTitle": "VS IMPOSTOR: Shambles",
+    "iconFile": "UI/icon64",
+    "defaultTransition": "swipe"
+}

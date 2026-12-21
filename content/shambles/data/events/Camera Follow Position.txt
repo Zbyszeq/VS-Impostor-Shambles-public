@@ -1,0 +1,4 @@
+Var 1: X Position, Y Position
+Var 2: Seconds, Easing
+
+Smoothly transitions the camera from one place to another, leave blank to reset to characters.

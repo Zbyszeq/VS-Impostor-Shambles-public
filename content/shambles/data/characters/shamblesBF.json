@@ -1,0 +1,210 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "anims/Idle instance"
+		},
+		{
+			"offsets": [
+				49,
+				45
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "anims/singLEFT instance"
+		},
+		{
+			"offsets": [
+				75,
+				22
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "anims/singDOWN instance"
+		},
+		{
+			"offsets": [
+				49,
+				69
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "anims/singUP instance"
+		},
+		{
+			"offsets": [
+				40,
+				54
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "anims/singRIGHT instance"
+		},
+		{
+			"offsets": [
+				44,
+				22
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "hey",
+			"indices": [],
+			"name": "anims/cheer instance"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				41,
+				31
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"name": "anims/singLEFTmiss instance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				75,
+				16
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"name": "anims/singDOWNmiss instance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				48,
+				48
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"name": "anims/singUPmiss instance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				40,
+				39
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"name": "anims/singRIGHTmiss instance",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				41,
+				31
+			],
+			"anim": "singLEFTmiss-loop",
+			"fps": 24,
+			"name": "anims/singLEFTmiss instance",
+			"indices": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				75,
+				16
+			],
+			"anim": "singDOWNmiss-loop",
+			"fps": 24,
+			"name": "anims/singDOWNmiss instance",
+			"indices": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				48,
+				48
+			],
+			"anim": "singUPmiss-loop",
+			"fps": 24,
+			"name": "anims/singUPmiss instance",
+			"indices": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				40,
+				39
+			],
+			"anim": "singRIGHTmiss-loop",
+			"fps": 24,
+			"name": "anims/singRIGHTmiss instance",
+			"indices": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"ghosts_enabled": false,
+	"image": "characters/ShamblesBF",
+	"position": [
+		0,
+		0
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": false,
+	"gameover_confirm_sound": null,
+	"healthicon": "shamblesbf",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": true,
+	"healthbar_colour": -13520687,
+	"camera_position": [
+		230,
+		-100
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 7.4,
+	"scale": 1,
+	"_editor_isPlayer": true
+}

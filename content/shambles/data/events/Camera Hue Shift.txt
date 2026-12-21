@@ -1,0 +1,4 @@
+Var 1: 0-180
+Var 2: seconds, ease
+
+changes the hue of the game

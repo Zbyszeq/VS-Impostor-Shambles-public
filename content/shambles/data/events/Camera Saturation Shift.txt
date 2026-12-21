@@ -1,0 +1,4 @@
+Var 1: 0-100
+Var 2: seconds, ease
+
+changes the game saturation
